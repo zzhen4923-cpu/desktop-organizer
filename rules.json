@@ -1,0 +1,370 @@
+{
+  "protectedDesktopNames": [
+    "桌面资料",
+    "其他软件（公用）",
+    "desktop.ini",
+    "一键整理桌面.lnk",
+    "[办公] 一键整理桌面.lnk"
+  ],
+  "keepLooseDesktopFolders": true,
+  "adwareUrlPatterns": [
+    "hao360\\.",
+    "2345\\.com",
+    "hao123\\."
+  ],
+  "shortcutCategories": [
+    {
+      "prefix": "[AI]",
+      "targetBox": "toolbox",
+      "keywords": [
+        "antigravity",
+        "反重力",
+        "chatgpt",
+        "codex",
+        "claude",
+        "cursor",
+        "gemini",
+        "copilot",
+        "ollama",
+        "deepseek",
+        "kimi",
+        "doubao",
+        "豆包",
+        "workbuddy",
+        "dsh desktop",
+        "trae",
+        "windsurf",
+        "ai studio",
+        "perplexity",
+        "lm studio",
+        "cherry studio",
+        "元宝",
+        "通义",
+        "智谱",
+        "文心"
+      ]
+    },
+    {
+      "prefix": "[VPN]",
+      "targetBox": "toolbox",
+      "keywords": [
+        "clash",
+        "verge",
+        "mihomo",
+        "v2ray",
+        "sing-box",
+        "easyconnect",
+        "sangfor",
+        "pangolin",
+        "watt toolkit",
+        "steam++",
+        "uu加速器",
+        "雷神",
+        "wireguard",
+        "tailscale",
+        "zerotier",
+        "shadowrocket",
+        "nekoray",
+        "hiddify",
+        "flclash",
+        "vpn",
+        "机场"
+      ]
+    },
+    {
+      "prefix": "[浏览器]",
+      "targetBox": "toolbox",
+      "keywords": [
+        "google chrome",
+        "chrome.exe",
+        "microsoft edge",
+        "msedge",
+        "firefox",
+        "opera",
+        "brave",
+        "vivaldi",
+        "arc",
+        "浏览器",
+        "夸克",
+        "360se"
+      ]
+    },
+    {
+      "prefix": "[办公]",
+      "targetBox": "toolbox",
+      "keywords": [
+        "wps",
+        "ksolaunch",
+        "winword",
+        "word",
+        "excel",
+        "powerpoint",
+        "powerpnt",
+        "onenote",
+        "腾讯文档",
+        "腾讯会议",
+        "wemeet",
+        "飞书",
+        "feishu",
+        "钉钉",
+        "dingtalk",
+        "notion",
+        "obsidian",
+        "typora",
+        "acrobat",
+        "foxit",
+        "pdf",
+        "百度网盘",
+        "baidunetdisk",
+        "阿里云盘",
+        "夸克网盘",
+        "bandizip",
+        "7-zip",
+        "winrar",
+        "向日葵",
+        "awesun",
+        "todesk",
+        "vivo办公套件",
+        "pcsuite",
+        "一键整理桌面",
+        "办公"
+      ]
+    },
+    {
+      "prefix": "[视频]",
+      "targetBox": "entertainment",
+      "keywords": [
+        "哔哩哔哩",
+        "bilibili",
+        "抖音",
+        "douyin",
+        "腾讯视频",
+        "qqlive",
+        "优酷",
+        "youku",
+        "爱奇艺",
+        "iqiyi",
+        "芒果",
+        "直播伴侣",
+        "webcast",
+        "影音播放器",
+        "potplayer",
+        "vlc",
+        "mpv",
+        "快手",
+        "小红书"
+      ]
+    },
+    {
+      "prefix": "[音乐]",
+      "targetBox": "entertainment",
+      "keywords": [
+        "网易云音乐",
+        "cloudmusic",
+        "qq音乐",
+        "qqmusic",
+        "酷狗",
+        "酷我",
+        "spotify",
+        "itunes",
+        "apple music",
+        "汽水音乐",
+        "foobar"
+      ]
+    },
+    {
+      "prefix": "[游戏]",
+      "targetBox": "entertainment",
+      "keywords": [
+        "steam",
+        "xbox",
+        "minecraft",
+        "epic games",
+        "wegame",
+        "雷电",
+        "mumu",
+        "原神",
+        "星穹铁道",
+        "绝区零",
+        "鸣潮",
+        "英雄联盟",
+        "valorant",
+        "5e",
+        "battle.net",
+        "ubisoft",
+        "rockstar",
+        "ea app",
+        "游戏"
+      ]
+    },
+    {
+      "prefix": "[3D]",
+      "targetBox": "productivity",
+      "keywords": [
+        "blender",
+        "maya",
+        "cinema 4d",
+        "c4d",
+        "3ds max",
+        "zbrush",
+        "houdini",
+        "substance",
+        "unity",
+        "tuanjie",
+        "unreal",
+        "keyshot",
+        "rhino",
+        "sketchup",
+        "solidworks"
+      ]
+    },
+    {
+      "prefix": "[CAD]",
+      "targetBox": "productivity",
+      "keywords": [
+        "autocad",
+        "acad.exe",
+        "中望cad",
+        "浩辰cad",
+        "天正",
+        "revit",
+        "cad"
+      ]
+    },
+    {
+      "prefix": "[设计]",
+      "targetBox": "productivity",
+      "keywords": [
+        "photoshop",
+        "illustrator",
+        "after effects",
+        "afterfx",
+        "premiere",
+        "dreamweaver",
+        "indesign",
+        "lightroom",
+        "audition",
+        "canva",
+        "figma",
+        "剪映",
+        "jianying",
+        "davinci",
+        "美图秀秀",
+        "coreldraw",
+        "sketch"
+      ]
+    },
+    {
+      "prefix": "[开发]",
+      "targetBox": "productivity",
+      "keywords": [
+        "visual studio",
+        "vscode",
+        "code.exe",
+        "devenv.exe",
+        "pycharm",
+        "intellij",
+        "webstorm",
+        "goland",
+        "clion",
+        "rider",
+        "android studio",
+        "github desktop",
+        "git bash",
+        "git gui",
+        "dev-c++",
+        "devcpp",
+        "postman",
+        "docker",
+        "navicat",
+        "dbeaver",
+        "xshell",
+        "finalshell"
+      ]
+    },
+    {
+      "prefix": "[社交]",
+      "targetBox": "social",
+      "keywords": [
+        "微信",
+        "weixin",
+        "wechat",
+        "qq",
+        "tim",
+        "telegram",
+        "discord",
+        "slack",
+        "teams",
+        "skype",
+        "outlook",
+        "foxmail",
+        "腾讯课堂",
+        "邮件"
+      ]
+    },
+    {
+      "prefix": "[终端]",
+      "targetBox": "shell",
+      "keywords": [
+        "powershell",
+        "pwsh",
+        "windows 终端",
+        "windows terminal",
+        "wt.exe",
+        "命令提示符",
+        "command prompt",
+        "cmd.exe",
+        "终端"
+      ]
+    }
+  ],
+  "fileExtensionRules": [
+    {
+      "name": "图片与设计素材",
+      "relativeDest": "图片与设计素材",
+      "extensions": [
+        ".png", ".jpg", ".jpeg", ".gif", ".webp", ".bmp", ".svg", ".ico", ".tif", ".tiff", ".heic",
+        ".psd", ".ai", ".aep", ".prproj", ".blend", ".c4d", ".glb", ".gltf", ".fbx", ".obj",
+        ".dwg", ".dxf", ".unity", ".unitypackage"
+      ]
+    },
+    {
+      "name": "文档资料",
+      "relativeDest": "文档资料\\工作与其他资料",
+      "extensions": [
+        ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx", ".pdf", ".txt", ".md", ".csv",
+        ".rtf", ".wps", ".et", ".dps", ".epub", ".xmind", ".json", ".xml", ".yaml", ".yml", ".ini", ".log"
+      ]
+    },
+    {
+      "name": "安装包与压缩包",
+      "relativeDest": "安装包与压缩包",
+      "extensions": [
+        ".zip", ".rar", ".7z", ".tar", ".gz", ".bz2", ".xz",
+        ".exe", ".msi", ".msix", ".appx", ".iso"
+      ]
+    },
+    {
+      "name": "启动脚本",
+      "relativeDest": "项目与工具\\启动脚本",
+      "extensions": [
+        ".bat", ".cmd", ".ps1", ".py", ".pyw", ".sh", ".vbs", ".js"
+      ]
+    },
+    {
+      "name": "网页文件",
+      "relativeDest": "项目与工具\\网页",
+      "extensions": [
+        ".html", ".htm", ".mhtml"
+      ]
+    },
+    {
+      "name": "影音与录屏",
+      "relativeDest": "影音与录屏",
+      "extensions": [
+        ".mp4", ".mkv", ".avi", ".mov", ".wmv", ".flv", ".webm",
+        ".mp3", ".wav", ".flac", ".aac", ".m4a", ".ogg"
+      ]
+    }
+  ]
+}

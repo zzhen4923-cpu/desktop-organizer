@@ -1,0 +1,12 @@
+# Runtime state & undo history
+last-run-manifest.json
+history/
+
+# Machine-specific personal rule overrides
+rules.local.json
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
